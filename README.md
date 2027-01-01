@@ -2,7 +2,7 @@
 <!-- AMMALOVEBLESSINGSONRECURSION -->
 
 <div align="center">
-  <img src="./assets/agent-shuttle.gif" width="100%" alt="Kirety Chowdary — Specialist Programmer at Infosys. An animated AI shuttle travels through input, reasoning, tool execution and verification, then loops." />
+  <img src="./assets/kirety-galaxy.gif" width="100%" alt="Kirety Chowdary appears in stardust beside a swirling blue and violet black hole." />
   <br/>
   <h3>AI that doesn't just answer — AI that can act.</h3>
   <p>
