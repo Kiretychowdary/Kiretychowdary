@@ -2,7 +2,7 @@
 <!-- AMMALOVEBLESSINGSONRECURSION -->
 
 <div align="center">
-  <img src="./assets/agent-workflow.gif" width="100%" alt="Kirety Chowdary — Specialist Programmer at Infosys. A floating AI robot moves through planning, tool use and verification." />
+  <img src="./assets/agent-shuttle.gif" width="100%" alt="Kirety Chowdary — Specialist Programmer at Infosys. An animated AI shuttle travels through input, reasoning, tool execution and verification, then loops." />
   <br/>
   <h3>AI that doesn't just answer — AI that can act.</h3>
   <p>
