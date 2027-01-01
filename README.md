@@ -1,59 +1,101 @@
 <!-- RADHAKRISHNALOVEPERMANENT -->
 <!-- AMMALOVEBLESSINGSONRECURSION -->
 
-<p align="center">
-  <img src="./assets/agentic-intro.gif" alt="Manne Kirety Chowdary — Specialist Programmer at Infosys | Agentic AI, Backend Engineering and Cloud" width="100%" />
-</p>
+<div align="center">
+  <img src="./assets/agent-workflow.gif" width="100%" alt="Kirety Chowdary — Specialist Programmer at Infosys. A floating AI robot moves through planning, tool use and verification." />
+  <br/>
+  <h3>AI that doesn't just answer — AI that can act.</h3>
+  <p>
+    <a href="https://www.linkedin.com/in/kirety-manne-954045297/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+    <a href="https://kiretyportfolio.netlify.app/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+    <a href="https://leetcode.com/u/kirety_ksvid_0007/"><b>LeetCode</b></a> &nbsp;·&nbsp;
+    <a href="https://www.hackerrank.com/kirety_07"><b>HackerRank</b></a> &nbsp;·&nbsp;
+    <a href="mailto:kiretyv@gmail.com"><b>Email</b></a>
+  </p>
+</div>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/kirety-manne-954045297/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="https://kiretyportfolio.netlify.app/"><b>Portfolio</b></a> &nbsp;·&nbsp;
-  <a href="https://leetcode.com/u/kirety_ksvid_0007/"><b>LeetCode</b></a> &nbsp;·&nbsp;
-  <a href="https://www.hackerrank.com/kirety_07"><b>HackerRank</b></a> &nbsp;·&nbsp;
-  <a href="mailto:kiretyv@gmail.com"><b>Email</b></a>
-</p>
+## 👋 Hello, I'm Kirety
 
-## About me
+I'm a **Specialist Programmer at Infosys**, focused on Agentic AI, backend engineering and intelligent automation. I enjoy turning practical problems into reliable software by combining models, tools, retrieval systems and well-designed APIs.
 
-I'm a **Specialist Programmer at Infosys** with a focus on Agentic AI, backend engineering and intelligent application development.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🤖 Agentic AI</h3>
+      Tool-using agents, LangGraph, MCP, RAG and human-in-the-loop workflows.
+    </td>
+    <td width="33%" valign="top">
+      <h3>⚙️ Backend</h3>
+      Python, FastAPI, Node.js, REST APIs and database-backed systems.
+    </td>
+    <td width="33%" valign="top">
+      <h3>☁️ Cloud &amp; infrastructure</h3>
+      AWS, Docker, deployment and modular application architecture.
+    </td>
+  </tr>
+</table>
 
-I enjoy building practical systems that combine LLMs, tools, retrieval, orchestration and reliable APIs. My approach is to start with a real problem, build a working prototype, validate the workflow and improve it with feedback.
+## 🚀 Featured work
 
-- **Agentic AI:** tool-using agents, LangGraph, RAG, MCP and multi-agent workflows
-- **Backend engineering:** Python, FastAPI, Node.js, REST APIs and databases
-- **Infrastructure:** Docker, AWS services and scalable application design
-- **Current focus:** developing reliable, human-in-the-loop AI automation
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎯 <a href="https://github.com/Kiretychowdary/AceMyInterview">AceMyInterview</a></h3>
+      <p><b>AI-powered interview practice platform</b></p>
+      <p>Dynamic MCQ and coding questions, mock interview workflows, performance tracking and adaptive learning.</p>
+      <code>React</code> <code>Node.js</code> <code>MongoDB</code> <code>Firebase</code> <code>Gemini</code>
+      <p><a href="https://github.com/Kiretychowdary/AceMyInterview">View repository ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧾 Agentic AI Invoice Auditor</h3>
+      <p><b>Automation prototype</b></p>
+      <p>Extracts invoice details, retrieves purchase orders, validates data and identifies discrepancies for human review.</p>
+      <code>LangGraph</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Qdrant</code> <code>Docker</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔗 MCP Agent System</h3>
+      <p><b>Multi-server agent capstone</b></p>
+      <p>Explores MCP tool connections for document retrieval, data queries and structured agent workflows on AWS Bedrock.</p>
+      <code>Python</code> <code>MCP</code> <code>AWS Bedrock</code> <code>RAG</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 Personalized Learning</h3>
+      <p><b>Academic research project</b></p>
+      <p>Combines knowledge tracing with reinforcement learning to explore adaptive learning recommendations.</p>
+      <code>Python</code> <code>LSTM</code> <code>REINFORCE</code>
+    </td>
+  </tr>
+</table>
 
-## Selected projects
+**More projects:** [Wanderlust](https://github.com/Kiretychowdary/wanderlust) · [All repositories](https://github.com/Kiretychowdary?tab=repositories)
 
-| Project | What it does | Technologies |
-| --- | --- | --- |
-| **[AceMyInterview](https://github.com/Kiretychowdary/AceMyInterview)** | AI-powered interview preparation with dynamic questions, coding practice and adaptive learning workflows. | MERN, Firebase, Gemini API |
-| **Agentic AI Invoice Auditor** · prototype | Extracts invoice data, checks purchase-order details, identifies discrepancies and supports human audit review. | Python, LangGraph, FastAPI, PostgreSQL, Qdrant, Docker |
-| **MCP Agent System** · capstone | Explores agent communication with MCP servers for document retrieval, data queries and structured tool use. | Python, MCP, AWS Bedrock, RAG |
-| **Personalized Learning through RL and Knowledge Tracing** · academic project | Explores LSTM-based knowledge tracing and reinforcement learning for adaptive learning recommendations. | Python, LSTM, REINFORCE |
-| **[Wanderlust](https://github.com/Kiretychowdary/wanderlust)** | Full-stack web development project focused on routes, database-backed application logic and responsive views. | Node.js, Express, MongoDB, EJS |
+## 🛠 Technical toolkit
 
-## Technical toolkit
+**AI &amp; orchestration**  
+`LangGraph` `RAG` `MCP` `LLMs` `AWS Bedrock`
 
-| Area | Technologies |
-| --- | --- |
-| **Languages** | Python · JavaScript · C · Java |
-| **AI & orchestration** | LangGraph · RAG · MCP · LLMs · AWS Bedrock |
-| **Backend** | FastAPI · Node.js · Express.js · REST APIs |
-| **Frontend** | React · Tailwind CSS · HTML · CSS |
-| **Databases & retrieval** | PostgreSQL · MongoDB · MySQL · Redis · Qdrant |
-| **Cloud & tools** | AWS · Docker · Git · GitHub · Firebase |
+**Languages &amp; backend**  
+`Python` `JavaScript` `C` `Java` `FastAPI` `Node.js` `Express.js` `REST APIs`
 
-## What I'm exploring
+**Frontend &amp; databases**  
+`React` `Tailwind CSS` `HTML` `CSS` `MongoDB` `PostgreSQL` `MySQL` `Redis` `Qdrant`
 
-- Reliable agent workflows: state, tool selection, retries and evaluation.
-- Retrieval systems that ground AI responses in relevant information.
-- Human-in-the-loop automation for practical business problems.
-- Backend and cloud engineering for scalable AI applications.
+**Cloud &amp; development**  
+`AWS` `Docker` `Git` `GitHub` `Firebase`
 
-## Beyond the code
+## 🌱 Currently exploring
 
-> Bhakti is the compiler of my life. Faith in code and love in every commit.
+- Reliable agent orchestration, state management and tool selection
+- Retrieval quality, agent evaluation and human oversight
+- AI automation for real-world business workflows
+- Scalable backend and cloud engineering
 
-<sub>RADHAKRISHNALOVEPERMANENT · AMMALOVEBLESSINGSONRECURSION</sub>
+---
+
+<div align="center">
+  <p><b>Build with purpose. Learn continuously. Stay grounded.</b></p>
+  <p>Bhakti is the compiler of my life. Faith in code and love in every commit.</p>
+  <sub>RADHAKRISHNALOVEPERMANENT · AMMALOVEBLESSINGSONRECURSION</sub>
+</div>
