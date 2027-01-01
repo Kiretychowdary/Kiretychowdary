@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="hero-title hero-description">
+  <title id="hero-title">Manne Kirety Chowdary — Agentic AI and Backend Engineering</title>
+  <desc id="hero-description">Animated professional profile banner featuring a central AI agent connected to planning, tools, retrieval, and verification nodes. Specialist Programmer at Infosys.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0a101c"/><stop offset=".5" stop-color="#111d32"/><stop offset="1" stop-color="#092c35"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#a78bfa"/><stop offset=".52" stop-color="#60a5fa"/><stop offset="1" stop-color="#31e8c6"/>
+    </linearGradient>
+    <radialGradient id="halo"><stop stop-color="#39dfd0" stop-opacity=".21"/><stop offset="1" stop-color="#39dfd0" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 H 0 V 28" fill="none" stroke="#9dc1ec" stroke-opacity=".055"/>
+    </pattern>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="frame"><rect x="1" y="1" width="1198" height="328" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="330" fill="url(#background)"/>
+    <rect width="1200" height="330" fill="url(#grid)"/>
+    <ellipse cx="970" cy="168" rx="280" ry="205" fill="url(#halo)"/>
+    <path d="M720 0 V330" stroke="#9dc1ec" stroke-opacity=".11"/>
+    <path d="M0 328 H1200" stroke="url(#accent)" stroke-width="4"/>
+    <g fill="none" stroke="#829bc7" stroke-opacity=".13">
+      <path d="M744 0 L1200 300"/><path d="M903 0 L1200 195"/><path d="M720 220 L888 330"/>
+    </g>
+    <g font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif">
+      <g transform="translate(60 36)">
+        <rect width="251" height="32" rx="16" fill="#122e3b" stroke="#3ad7c4" stroke-opacity=".40"/>
+        <circle cx="17" cy="16" r="4.2" fill="#41e6c9">
+          <animate attributeName="opacity" values="1;.45;1" dur="2.4s" repeatCount="indefinite"/>
+        </circle>
+        <text x="31" y="21" fill="#92f5e4" font-size="13" font-weight="700" letter-spacing="1.5">SOFTWARE ENGINEERING</text>
+      </g>
+      <text x="59" y="117" fill="#f5f7ff" font-weight="750" font-size="46" letter-spacing="-1.7">Manne Kirety Chowdary</text>
+      <rect x="62" y="139" width="550" height="3" rx="1.5" fill="#354763"/>
+      <rect x="62" y="139" width="180" height="3" rx="1.5" fill="url(#accent)">
+        <animate attributeName="x" values="62;432;62" dur="6s" repeatCount="indefinite"/>
+      </rect>
+      <text x="62" y="181" fill="#cdd8eb" font-size="24" font-weight="600">Specialist Programmer @ Infosys</text>
+      <text x="62" y="219" fill="#d2e1ed" font-size="18" font-weight="400">Building intelligent, reliable software systems.</text>
+      <g transform="translate(62 255)" font-size="14" font-weight="650" text-anchor="middle">
+        <rect width="139" height="35" rx="7" fill="#172942" stroke="#a78bfa" stroke-opacity=".55"/>
+        <text x="69.5" y="22" fill="#c6b5ff">AGENTIC AI</text>
+        <rect x="149" width="196" height="35" rx="7" fill="#142c43" stroke="#60a5fa" stroke-opacity=".55"/>
+        <text x="247" y="22" fill="#a9d3ff">BACKEND ENGINEERING</text>
+        <rect x="355" width="99" height="35" rx="7" fill="#102f36" stroke="#31e8c6" stroke-opacity=".55"/>
+        <text x="404.5" y="22" fill="#8ef6e1">CLOUD</text>
+      </g>
+      <g transform="translate(954 163)">
+        <circle r="128" fill="none" stroke="#78e4d6" stroke-opacity=".10" stroke-dasharray="3 12"/>
+        <circle r="103" fill="none" stroke="#78e4d6" stroke-opacity=".14"/>
+        <circle r="75" fill="none" stroke="#8d9fea" stroke-opacity=".20" stroke-dasharray="60 18 21 20"/>
+        <g fill="none" stroke-linecap="round">
+          <path d="M0 -103 A103 103 0 0 1 103 0" stroke="#4de4cb" stroke-width="2" stroke-opacity=".75">
+            <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
+          </path>
+          <path d="M0 75 A75 75 0 0 1 -75 0" stroke="#a78bfa" stroke-width="2" stroke-opacity=".85">
+            <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="11s" repeatCount="indefinite"/>
+          </path>
+        </g>
+        <g stroke="#63b7c9" stroke-width="1.5" stroke-opacity=".53" fill="none">
+          <path d="M-36 -36 L-96 -89"/><path d="M36 -36 L96 -89"/>
+          <path d="M-36 36 L-96 89"/><path d="M36 36 L96 89"/>
+        </g>
+        <g fill="#8be7e0" filter="url(#glow)">
+          <circle r="3.5"><animateMotion path="M-96 -89 L-36 -36" dur="2.8s" repeatCount="indefinite"/></circle>
+          <circle r="3.5"><animateMotion path="M36 -36 L96 -89" dur="3.1s" repeatCount="indefinite"/></circle>
+          <circle r="3.5"><animateMotion path="M-96 89 L-36 36" dur="3.3s" repeatCount="indefinite"/></circle>
+          <circle r="3.5"><animateMotion path="M36 36 L96 89" dur="3.6s" repeatCount="indefinite"/></circle>
+        </g>
+        <circle r="60" fill="#113746" stroke="#3ae0c5" stroke-opacity=".8" stroke-width="1.3"/>
+        <circle r="50" fill="#102433" stroke="#82f3e3" stroke-opacity=".28"/>
+        <circle r="44" fill="none" stroke="#31e8c6" stroke-opacity=".32">
+          <animate attributeName="r" values="44;55;44" dur="3.2s" repeatCount="indefinite"/>
+          <animate attributeName="stroke-opacity" values=".55;.1;.55" dur="3.2s" repeatCount="indefinite"/>
+        </circle>
+        <path d="M-13 -23 L0 -30 L13 -23 L13 -8 L0 -1 L-13 -8 Z" fill="#123b4a" stroke="#8af4e3" stroke-width="1.8"/>
+        <circle cx="-13" cy="-23" r="3" fill="#b0fff4"/><circle cx="13" cy="-8" r="3" fill="#b0fff4"/><circle cx="0" cy="-30" r="3" fill="#b0fff4"/>
+        <text y="22" text-anchor="middle" fill="#e5fbf8" font-size="15" font-weight="800" letter-spacing="1.6">AGENT</text>
+        <g text-anchor="middle" font-size="12" font-weight="700" letter-spacing=".6">
+          <g transform="translate(-111 -100)"><rect x="-40" y="-15" width="80" height="30" rx="9" fill="#202440" stroke="#a78bfa" stroke-opacity=".75"/><text y="4" fill="#d6caff">PLAN</text></g>
+          <g transform="translate(111 -100)"><rect x="-40" y="-15" width="80" height="30" rx="9" fill="#142c43" stroke="#60a5fa" stroke-opacity=".75"/><text y="4" fill="#b9ddff">TOOLS</text></g>
+          <g transform="translate(-111 100)"><rect x="-40" y="-15" width="80" height="30" rx="9" fill="#142c43" stroke="#60a5fa" stroke-opacity=".75"/><text y="4" fill="#b9ddff">RETRIEVE</text></g>
+          <g transform="translate(111 100)"><rect x="-40" y="-15" width="80" height="30" rx="9" fill="#15352f" stroke="#31e8c6" stroke-opacity=".75"/><text y="4" fill="#9cf7e7">VERIFY</text></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="328" rx="24" fill="none" stroke="#67819c" stroke-opacity=".45"/>
+</svg>

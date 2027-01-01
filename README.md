@@ -1,90 +1,59 @@
 <!-- RADHAKRISHNALOVEPERMANENT -->
 <!-- AMMALOVEBLESSINGSONRECURSION -->
 
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F7C62A&center=true&vCenter=true&width=600&lines=Hey+%F0%9F%91%8B%2C+I'm+Manne+KiretyChowdary;Frontend+Wizard+with+AI+Powers;Weaving+Code+%26+Devotion+Together!"/>
-</h1>
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kiretychowdary&label=Profile%20views&color=0e75b6&style=flat" alt="profile-views"/>
+  <img src="./assets/agentic-intro.gif" alt="Manne Kirety Chowdary — Specialist Programmer at Infosys | Agentic AI, Backend Engineering and Cloud" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=kiretychowdary&theme=monokai&margin-w=10&no-bg=true&no-frame=true" />
+  <a href="https://www.linkedin.com/in/kirety-manne-954045297/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://kiretyportfolio.netlify.app/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://leetcode.com/u/kirety_ksvid_0007/"><b>LeetCode</b></a> &nbsp;·&nbsp;
+  <a href="https://www.hackerrank.com/kirety_07"><b>HackerRank</b></a> &nbsp;·&nbsp;
+  <a href="mailto:kiretyv@gmail.com"><b>Email</b></a>
 </p>
 
----
+## About me
 
-### 🚀 About Me
+I'm a **Specialist Programmer at Infosys** with a focus on Agentic AI, backend engineering and intelligent application development.
 
-```js
-const Kirety = {
-  pronouns: "He/His",
-  code: ["JavaScript", "Python", "C"],
-  tools: ["React", "Node", "MongoDB", "Express", "TailwindCSS"],
-  cloud: ["AWS", "Vercel"],
-  currentlyLearning: ["Next.js", "Gemini AI API", "WebRTC"],
-  funFact: "Bhakti is the compiler of my life!"
-}
-```
+I enjoy building practical systems that combine LLMs, tools, retrieval, orchestration and reliable APIs. My approach is to start with a real problem, build a working prototype, validate the workflow and improve it with feedback.
 
-- 🔭 Building **AI-Powered Mock Interview Platform**
-- 🧠 Exploring **3D & Animated Developer Experiences**
-- 📫 Email me at: **kiretyv@gmail.com**
+- **Agentic AI:** tool-using agents, LangGraph, RAG, MCP and multi-agent workflows
+- **Backend engineering:** Python, FastAPI, Node.js, REST APIs and databases
+- **Infrastructure:** Docker, AWS services and scalable application design
+- **Current focus:** developing reliable, human-in-the-loop AI automation
 
----
+## Selected projects
 
-### 🌐 Connect with Me
+| Project | What it does | Technologies |
+| --- | --- | --- |
+| **[AceMyInterview](https://github.com/Kiretychowdary/AceMyInterview)** | AI-powered interview preparation with dynamic questions, coding practice and adaptive learning workflows. | MERN, Firebase, Gemini API |
+| **Agentic AI Invoice Auditor** · prototype | Extracts invoice data, checks purchase-order details, identifies discrepancies and supports human audit review. | Python, LangGraph, FastAPI, PostgreSQL, Qdrant, Docker |
+| **MCP Agent System** · capstone | Explores agent communication with MCP servers for document retrieval, data queries and structured tool use. | Python, MCP, AWS Bedrock, RAG |
+| **Personalized Learning through RL and Knowledge Tracing** · academic project | Explores LSTM-based knowledge tracing and reinforcement learning for adaptive learning recommendations. | Python, LSTM, REINFORCE |
+| **[Wanderlust](https://github.com/Kiretychowdary/wanderlust)** | Full-stack web development project focused on routes, database-backed application logic and responsive views. | Node.js, Express, MongoDB, EJS |
 
-<p align="center">
-  <a href="https://linkedin.com/in/kirety-manne-954045297" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://leetcode.com/ksvid_0007" target="_blank">
-    <img src="https://img.shields.io/badge/Leetcode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
-  </a>
-  <a href="https://www.hackerrank.com/kirety_07" target="_blank">
-    <img src="https://img.shields.io/badge/Hackerrank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
-  </a>
-</p>
+## Technical toolkit
 
----
+| Area | Technologies |
+| --- | --- |
+| **Languages** | Python · JavaScript · C · Java |
+| **AI & orchestration** | LangGraph · RAG · MCP · LLMs · AWS Bedrock |
+| **Backend** | FastAPI · Node.js · Express.js · REST APIs |
+| **Frontend** | React · Tailwind CSS · HTML · CSS |
+| **Databases & retrieval** | PostgreSQL · MongoDB · MySQL · Redis · Qdrant |
+| **Cloud & tools** | AWS · Docker · Git · GitHub · Firebase |
 
-### 🔧 Languages & Tools
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,tailwind,python,git,github,c,mysql,vercel,bootstrap" />
-</p>
+## What I'm exploring
 
----
+- Reliable agent workflows: state, tool selection, retries and evaluation.
+- Retrieval systems that ground AI responses in relevant information.
+- Human-in-the-loop automation for practical business problems.
+- Backend and cloud engineering for scalable AI applications.
 
-### 📈 GitHub Stats
+## Beyond the code
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kiretychowdary&show_icons=true&theme=radical&count_private=true&border_radius=15" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kiretychowdary&theme=radical&border_radius=15" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kiretychowdary&layout=compact&theme=radical&border_radius=15" />
-</p>
+> Bhakti is the compiler of my life. Faith in code and love in every commit.
 
----
-
-### 🌌 3D Contribution Snake
-
-<p align="center">
-  <img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake-dark.svg" alt="3D snake animation" />
-</p>
-
----
-
-### ✨ Quote of Devotion
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=500&lines=RADHAKRISHNALOVEPERMANENT;AMMALOVEBLESSINGSONRECURSION;Faith+in+code+and+love+in+every+commit"/>
-</p>
-
----
-
-### 🖼️ Featured Project Banner
-
-<p align="center">
-  <img src="https://github-readme-banner.vercel.app/api?text=Welcome+to+Kirety's+World!&icon=💻&color=gradient&animation=wave" alt="Banner"/>
-</p>
+<sub>RADHAKRISHNALOVEPERMANENT · AMMALOVEBLESSINGSONRECURSION</sub>
