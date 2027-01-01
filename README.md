@@ -14,78 +14,56 @@
   </p>
 </div>
 
-## 👋 Hello, I'm Kirety
+---
 
-I'm a **Specialist Programmer at Infosys**, focused on Agentic AI, backend engineering and intelligent automation. I enjoy turning practical problems into reliable software by combining models, tools, retrieval systems and well-designed APIs.
+## 01 · About me
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>🤖 Agentic AI</h3>
-      Tool-using agents, LangGraph, MCP, RAG and human-in-the-loop workflows.
-    </td>
-    <td width="33%" valign="top">
-      <h3>⚙️ Backend</h3>
-      Python, FastAPI, Node.js, REST APIs and database-backed systems.
-    </td>
-    <td width="33%" valign="top">
-      <h3>☁️ Cloud &amp; infrastructure</h3>
-      AWS, Docker, deployment and modular application architecture.
-    </td>
-  </tr>
-</table>
+I build intelligent applications that connect AI models, tools, data and backend services. My focus is Agentic AI, reliable automation and scalable software engineering.
 
-## 🚀 Featured work
+| Focus area | What I work with |
+| :--- | :--- |
+| **Agentic AI** | Tool-using agents, LangGraph, MCP, RAG and human oversight |
+| **Backend engineering** | Python, FastAPI, Node.js, REST APIs and databases |
+| **Cloud & infrastructure** | AWS, Docker, deployment and modular architecture |
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎯 <a href="https://github.com/Kiretychowdary/ace-my-interview">AceMyInterview</a></h3>
-      <p><b>AI-powered interview practice platform</b></p>
-      <p>Dynamic MCQ and coding questions, mock interview workflows, performance tracking and adaptive learning.</p>
-      <code>React</code> <code>Node.js</code> <code>MongoDB</code> <code>Firebase</code> <code>Gemini</code>
-      <p><a href="https://github.com/Kiretychowdary/ace-my-interview">View repository ↗</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧾 Agentic AI Invoice Auditor</h3>
-      <p><b>Automation prototype</b></p>
-      <p>Extracts invoice details, retrieves purchase orders, validates data and identifies discrepancies for human review.</p>
-      <code>LangGraph</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Qdrant</code> <code>Docker</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔗 MCP Agent System</h3>
-      <p><b>Multi-server agent capstone</b></p>
-      <p>Explores MCP tool connections for document retrieval, data queries and structured agent workflows on AWS Bedrock.</p>
-      <code>Python</code> <code>MCP</code> <code>AWS Bedrock</code> <code>RAG</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧠 Personalized Learning</h3>
-      <p><b>Academic research project</b></p>
-      <p>Combines knowledge tracing with reinforcement learning to explore adaptive learning recommendations.</p>
-      <code>Python</code> <code>LSTM</code> <code>REINFORCE</code>
-    </td>
-  </tr>
-</table>
+## 02 · Selected projects
 
-**More projects:** [KSVID Chat](https://github.com/Kiretychowdary/ksvid-chat-app) · [Wanderlust](https://github.com/Kiretychowdary/wanderlust) · [UTrack](https://github.com/Kiretychowdary/Utrack) · [Portfolio & blog](https://github.com/Kiretychowdary/kirety-portfolio) · [All repositories](https://github.com/Kiretychowdary?tab=repositories)
+| Project | Overview | Technologies |
+| :--- | :--- | :--- |
+| [**AceMyInterview**](https://github.com/Kiretychowdary/ace-my-interview) | AI-powered interview practice, coding questions and performance tracking | React, Node.js, MongoDB, Firebase, Gemini |
+| **Agentic AI Invoice Auditor** | Invoice extraction, purchase-order validation and discrepancy review prototype | LangGraph, FastAPI, PostgreSQL, Qdrant, Docker |
+| **MCP Agent System** | Multi-server agent capstone for document retrieval and data queries | Python, MCP, AWS Bedrock, RAG |
+| **Personalized Learning** | Academic research on adaptive learning and knowledge tracing | Python, LSTM, REINFORCE |
+| [**KSVID Chat**](https://github.com/Kiretychowdary/ksvid-chat-app) | Real-time messaging application | React, Express, Socket.IO, MongoDB |
+| [**Wanderlust**](https://github.com/Kiretychowdary/wanderlust) | Full-stack travel application | Node.js, Express, MongoDB |
+| [**UTrack**](https://github.com/Kiretychowdary/Utrack) | Personal security and expense tracking | React, Firebase |
+| [**Portfolio & Blog**](https://github.com/Kiretychowdary/kirety-portfolio) | Personal portfolio and technical writing | Next.js |
 
-## 🛠 Technical toolkit
+[Explore all repositories →](https://github.com/Kiretychowdary?tab=repositories)
 
-**AI &amp; orchestration**  
-`LangGraph` `RAG` `MCP` `LLMs` `AWS Bedrock`
+## 03 · Technical toolkit
 
-**Languages &amp; backend**  
-`Python` `JavaScript` `C` `Java` `FastAPI` `Node.js` `Express.js` `REST APIs`
+**AI & orchestration**
 
-**Frontend &amp; databases**  
-`React` `Tailwind CSS` `HTML` `CSS` `MongoDB` `PostgreSQL` `MySQL` `Redis` `Qdrant`
+![LangGraph](https://img.shields.io/badge/LangGraph-18243b?style=flat-square&labelColor=18243b&color=18243b) ![RAG](https://img.shields.io/badge/RAG-18243b?style=flat-square&labelColor=18243b&color=18243b) ![MCP](https://img.shields.io/badge/MCP-18243b?style=flat-square&labelColor=18243b&color=18243b) ![LLMs](https://img.shields.io/badge/LLMs-18243b?style=flat-square&labelColor=18243b&color=18243b) ![AWS Bedrock](https://img.shields.io/badge/AWS%20Bedrock-18243b?style=flat-square&labelColor=18243b&color=18243b)
 
-**Cloud &amp; development**  
-`AWS` `Docker` `Git` `GitHub` `Firebase`
+**Languages & backend**
 
-## 🌱 Currently exploring
+![Python](https://img.shields.io/badge/Python-18243b?style=flat-square&labelColor=18243b&color=18243b) ![JavaScript](https://img.shields.io/badge/JavaScript-18243b?style=flat-square&labelColor=18243b&color=18243b) ![C](https://img.shields.io/badge/C-18243b?style=flat-square&labelColor=18243b&color=18243b) ![Java](https://img.shields.io/badge/Java-18243b?style=flat-square&labelColor=18243b&color=18243b) ![FastAPI](https://img.shields.io/badge/FastAPI-18243b?style=flat-square&labelColor=18243b&color=18243b) ![Node.js](https://img.shields.io/badge/Node.js-18243b?style=flat-square&labelColor=18243b&color=18243b) ![Express.js](https://img.shields.io/badge/Express.js-18243b?style=flat-square&labelColor=18243b&color=18243b) ![REST APIs](https://img.shields.io/badge/REST%20APIs-18243b?style=flat-square&labelColor=18243b&color=18243b)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-18243b?style=flat-square&labelColor=18243b&color=18243b) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-18243b?style=flat-square&labelColor=18243b&color=18243b) ![HTML](https://img.shields.io/badge/HTML-18243b?style=flat-square&labelColor=18243b&color=18243b) ![CSS](https://img.shields.io/badge/CSS-18243b?style=flat-square&labelColor=18243b&color=18243b)
+
+**Databases**
+
+![MongoDB](https://img.shields.io/badge/MongoDB-18243b?style=flat-square&labelColor=18243b&color=18243b) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18243b?style=flat-square&labelColor=18243b&color=18243b) ![MySQL](https://img.shields.io/badge/MySQL-18243b?style=flat-square&labelColor=18243b&color=18243b) ![Redis](https://img.shields.io/badge/Redis-18243b?style=flat-square&labelColor=18243b&color=18243b) ![Qdrant](https://img.shields.io/badge/Qdrant-18243b?style=flat-square&labelColor=18243b&color=18243b)
+
+**Cloud & development**
+
+![AWS](https://img.shields.io/badge/AWS-18243b?style=flat-square&labelColor=18243b&color=18243b) ![Docker](https://img.shields.io/badge/Docker-18243b?style=flat-square&labelColor=18243b&color=18243b) ![Git](https://img.shields.io/badge/Git-18243b?style=flat-square&labelColor=18243b&color=18243b) ![GitHub](https://img.shields.io/badge/GitHub-18243b?style=flat-square&labelColor=18243b&color=18243b) ![Firebase](https://img.shields.io/badge/Firebase-18243b?style=flat-square&labelColor=18243b&color=18243b)
+
+## 04 · Currently exploring
 
 - Reliable agent orchestration, state management and tool selection
 - Retrieval quality, agent evaluation and human oversight
