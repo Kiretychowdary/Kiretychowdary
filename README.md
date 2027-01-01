@@ -40,11 +40,11 @@ I'm a **Specialist Programmer at Infosys**, focused on Agentic AI, backend engin
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎯 <a href="https://github.com/Kiretychowdary/AceMyInterview">AceMyInterview</a></h3>
+      <h3>🎯 <a href="https://github.com/Kiretychowdary/ace-my-interview">AceMyInterview</a></h3>
       <p><b>AI-powered interview practice platform</b></p>
       <p>Dynamic MCQ and coding questions, mock interview workflows, performance tracking and adaptive learning.</p>
       <code>React</code> <code>Node.js</code> <code>MongoDB</code> <code>Firebase</code> <code>Gemini</code>
-      <p><a href="https://github.com/Kiretychowdary/AceMyInterview">View repository ↗</a></p>
+      <p><a href="https://github.com/Kiretychowdary/ace-my-interview">View repository ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🧾 Agentic AI Invoice Auditor</h3>
@@ -69,7 +69,7 @@ I'm a **Specialist Programmer at Infosys**, focused on Agentic AI, backend engin
   </tr>
 </table>
 
-**More projects:** [Wanderlust](https://github.com/Kiretychowdary/wanderlust) · [All repositories](https://github.com/Kiretychowdary?tab=repositories)
+**More projects:** [KSVID Chat](https://github.com/Kiretychowdary/ksvid-chat-app) · [Wanderlust](https://github.com/Kiretychowdary/wanderlust) · [UTrack](https://github.com/Kiretychowdary/Utrack) · [Portfolio & blog](https://github.com/Kiretychowdary/kirety-portfolio) · [All repositories](https://github.com/Kiretychowdary?tab=repositories)
 
 ## 🛠 Technical toolkit
 
